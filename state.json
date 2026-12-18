@@ -39,7 +39,7 @@
      "url": "https://single-market-economy.ec.europa.eu/document/download/c6e19c79-387b-4ec6-a00b-5495fdbfa0df_en?filename=FS_digital%20product%20passport-ET0126128ENN.pdf"
     }
    },
-   "hash": "30b83a7b64eed296991f450bd51faab695f10c2c485c2083d10125fbff72699d"
+   "hash": "187babcd773257bea7a9b9e1ce50d03d1663f9b28ec620f540b90c72c021bf1a"
   },
   "DPP Registry": {
    "files": {
@@ -64,6 +64,13 @@
   }
  },
  "items": [
+  {
+   "title": "[Page changed] DPP Resources & documentation",
+   "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
+   "guid": "DPP Resources & documentation-187babcd7732",
+   "desc": "Text on this page changed. Note: V1.04, last update on 18 December 2026 | Note: V5, last update on 18 December 2026",
+   "date": "Fri, 18 Dec 2026 15:43:21 +0000"
+  },
   {
    "title": "[Page changed] DPP Resources & documentation",
    "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
