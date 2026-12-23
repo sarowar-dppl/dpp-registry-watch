@@ -60,10 +60,17 @@
   },
   "DPP harmonised standards": {
    "files": {},
-   "hash": "1479cf7d5462f2f950a9fc7599db81ad3e23ad0d0f93a75ffb212ba619f6d6e0"
+   "hash": "5922ea8f2f8410cb2f3f4e565e6557303f2a8bd3d0717cd0eb25ad21de0beba6"
   }
  },
  "items": [
+  {
+   "title": "[Page changed] DPP harmonised standards",
+   "link": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/digital-product-passport-dpp_en",
+   "guid": "DPP harmonised standards-5922ea8f2f84",
+   "desc": "Text on this page changed. ",
+   "date": "Wed, 23 Dec 2026 09:13:33 +0000"
+  },
   {
    "title": "[Page changed] DPP Resources & documentation",
    "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
