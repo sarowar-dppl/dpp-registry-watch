@@ -39,7 +39,7 @@
      "url": "https://single-market-economy.ec.europa.eu/document/download/c6e19c79-387b-4ec6-a00b-5495fdbfa0df_en?filename=FS_digital%20product%20passport-ET0126128ENN.pdf"
     }
    },
-   "hash": "187babcd773257bea7a9b9e1ce50d03d1663f9b28ec620f540b90c72c021bf1a"
+   "hash": "1f4e1c55b82a80fc8842344602ac30d9d7557c97f11f02475059d089734250b8"
   },
   "DPP Registry": {
    "files": {
@@ -48,15 +48,15 @@
      "url": "https://single-market-economy.ec.europa.eu/document/download/079a45e2-469f-4eec-b1e5-32e8e05d1357_en?filename=dpp_registry_user_guide_for_economic_operators.pdf"
     }
    },
-   "hash": "f35d9c807b1b503b72e9f4fcf641955e82b84ce54eb526e06ccd5545579f4228"
+   "hash": "6f3db6c8dfbcdb4b9948724d7618cc8045f0c356563b0177ebd3322bebeef4a1"
   },
   "DPP hub": {
    "files": {},
-   "hash": "65cd2fe8b28b7c4d8ae9ce92bdef642faa446a89797d8276b55c20d98caf2909"
+   "hash": "31c58502938c4b6019fb1c315bd2da506a8f6032e02c76bdca7f9f722378274d"
   },
   "DPP for economic operators": {
    "files": {},
-   "hash": "bdcb2bc9f3618d53337521b6ecdf90aec10cb1b3128879d35d9136dfc98bc31f"
+   "hash": "b56bf44320c9099aca4a0c6f27e07c30ffa644a809c9f41883060635847ecd80"
   },
   "DPP harmonised standards": {
    "files": {},
@@ -64,6 +64,34 @@
   }
  },
  "items": [
+  {
+   "title": "[Page changed] DPP Resources & documentation",
+   "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
+   "guid": "DPP Resources & documentation-1f4e1c55b82a",
+   "desc": "Text on this page changed. Note: V1.04, last update on 18 December 2026 | Note: V5, last update on 18 December 2026",
+   "date": "Wed, 23 Dec 2026 08:20:42 +0000"
+  },
+  {
+   "title": "[Page changed] DPP Registry",
+   "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/dpp-registry_en",
+   "guid": "DPP Registry-6f3db6c8dfbc",
+   "desc": "Text on this page changed. Note: Testing features described in the technical guidelines will become available gradually before the Registry goes live",
+   "date": "Wed, 23 Dec 2026 08:20:42 +0000"
+  },
+  {
+   "title": "[Page changed] DPP hub",
+   "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "guid": "DPP hub-31c58502938c",
+   "desc": "Text on this page changed. ",
+   "date": "Wed, 23 Dec 2026 08:20:42 +0000"
+  },
+  {
+   "title": "[Page changed] DPP for economic operators",
+   "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/economic-operators_en",
+   "guid": "DPP for economic operators-b56bf44320c9",
+   "desc": "Text on this page changed. ",
+   "date": "Wed, 23 Dec 2026 08:20:42 +0000"
+  },
   {
    "title": "[Page changed] DPP Resources & documentation",
    "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
