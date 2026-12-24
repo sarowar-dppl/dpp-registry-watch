@@ -52,7 +52,7 @@
   },
   "DPP hub": {
    "files": {},
-   "hash": "df6401c3eff1f2ad2a92edbfe3d80f2f738c141b13afe1dde326ae8f07578efe"
+   "hash": "a95c0de2d52eee303a985d6f8967f604aeb9e3393c948b2cc9315da79100def7"
   },
   "DPP for economic operators": {
    "files": {},
@@ -64,6 +64,13 @@
   }
  },
  "items": [
+  {
+   "title": "[Page changed] DPP hub",
+   "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+   "guid": "DPP hub-a95c0de2d52e",
+   "desc": "Text on this page changed. ",
+   "date": "Thu, 24 Dec 2026 18:07:20 +0000"
+  },
   {
    "title": "[Page changed] DPP hub",
    "link": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
